@@ -1,0 +1,10 @@
+# Material del curso (no se publica)
+*.pdf
+
+# Scripts generadores
+.build_*.py
+
+# Temporales de Office y Jupyter
+~$*
+.ipynb_checkpoints/
+__pycache__/
